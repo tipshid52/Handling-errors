@@ -18,5 +18,5 @@ if ( ! reader ) throw logic_error ("file not found") ;
 
 save and compile and run the program and the output changes.
 
-Now run the first code before u edit it, then u can edit da code to wtv i wrote
+Now run the first code before u edit it, then u can edit da code to wtv i wrote.
 nya!~ >_<
